@@ -47,7 +47,8 @@ layout: hextra-home
   {{< hextra/feature-card
     title="lang_js"
     icon="lightning-bolt"
-    subtitle=`<span class="lab-tag">prototype</span> JavaScript stored routines for MariaDB. In preparation.`
+    subtitle=`<span class="lab-tag">prototype</span> JavaScript stored routines for MariaDB on QuickJS-ng: functions and procedures in the language JAVASCRIPT.`
+    link="https://github.com/OlafRocket/lang_js"
     style="background: radial-gradient(ellipse at 50% 90%, rgba(96, 58, 34, 0.28), rgba(255, 255, 255, 0));"
   >}}
 {{< /hextra/feature-grid >}}
