@@ -1,0 +1,8 @@
+{{- /* Series line above the title of a blog post: "<series_name>, part <series_part>".
+       Front matter: series_name (text), series_part (number, optional).
+       The key "series" is not used: the theme reads it as a list.
+       Context: dict with "page" and "class". */ -}}
+{{- $page := .page -}}
+{{- with $page.Params.series_name -}}
+<p class="{{ $.class }}">{{ . }}{{ with $page.Params.series_part }}, part {{ . }}{{ end }}</p>
+{{- end -}}

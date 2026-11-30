@@ -16,6 +16,8 @@ with [Hugo](https://gohugo.io) and the
 | `content/blog/` | Blog posts |
 | `archetypes/blog.md` | Template for new blog posts |
 | `layouts/_partials/navbar-title.html` | Theme override: no site name in the navbar of the home page |
+| `layouts/blog/single.html`, `layouts/blog/list.html` | Theme overrides (copies of Hextra v0.13.0): series line above the title of a post |
+| `layouts/_partials/lab-series.html` | Series line of a blog post |
 | `static/fonts/` | Display font Fraunces (SIL Open Font License) |
 | `static/images/authors/` | Author pictures |
 | `themes/hextra/` | Theme, git submodule pinned to v0.13.0 |
@@ -68,6 +70,7 @@ Body.
 | Field | Meaning |
 |---|---|
 | `draft` | A draft is shown by `hugo server -D` only and is not deployed. Remove the line to publish |
+| `series_name`, `series_part` | Optional. Shown above the title as "`series_name`, part `series_part`". The key `series` is reserved by the theme |
 | `authors` | Name, link and picture shown under the post title. One entry per author; pictures are in `static/images/authors/` |
 
 ## Links to repository files

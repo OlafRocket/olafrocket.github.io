@@ -2,13 +2,15 @@
 title: MariaDB speaks your language
 date: 2026-11-30
 draft: false
+series_name: Beyond SQL
+series_part: 2
 tags: [mariadb, python, javascript, lang_python, lang_js]
 authors:
   - name: Olaf Razzoli
     link: https://github.com/OlafRocket
     image: /images/authors/olaf.png
 ---
-MariaDB has always let you write `LANGUAGE SQL` in `CREATE FUNCTION` and `CREATE PROCEDURE`: a choice with exactly one option. The [previous post](/blog/why-python-in-mariadb/) ended with a promise to give that clause a reason to exist. One thing led to another again, and I ended up with a pluggable interface, because Python might not be the right choice for everyone.
+MariaDB has always let you write `LANGUAGE SQL` in `CREATE FUNCTION` and `CREATE PROCEDURE`: a choice with exactly one option. [Part 1](/blog/why-python-in-mariadb/) ended with a promise to give that clause a reason to exist. One thing led to another again, and I ended up with a pluggable interface, because Python might not be the right choice for everyone.
 
 <!--more-->
 

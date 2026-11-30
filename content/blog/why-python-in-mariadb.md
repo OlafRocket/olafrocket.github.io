@@ -2,6 +2,8 @@
 title: Why I put Python inside MariaDB
 date: 2026-11-29
 draft: false
+series_name: Beyond SQL
+series_part: 1
 tags: [mariadb, python, lang_python]
 authors:
   - name: Olaf Razzoli
@@ -188,6 +190,6 @@ Without it, version 0.5 is a legitimate plugin. It is still an alpha, but its dr
 
 The second version is the main branch, for MariaDB 13.3. It adds what a plugin cannot do on 12.3: aggregate and window functions written in Python. That is where `py_agg` lives, and with it the batches of rows as numpy arrays and the second half of the Iris example. MariaDB 13.3 is itself an alpha, so this is the version for experiments, and the one where the next steps happen.
 
-Next stop, integration: teaching MariaDB's `CREATE FUNCTION` and `CREATE PROCEDURE` to accept something other than SQL, and adding a new type of plugin.
+Next stop, integration: teaching MariaDB's `CREATE FUNCTION` and `CREATE PROCEDURE` to accept something other than SQL, and adding a new type of plugin. That is part 2: [MariaDB speaks your language](/blog/mariadb-speaks-your-language/).
 
 I started out wanting a handful of analysis functions. In the end I didn't write any: with Python in the server, anyone can write their own!
