@@ -33,21 +33,21 @@ layout: hextra-home
   {{< hextra/feature-card
     title="MariaDB language plugins"
     icon="puzzle"
-    subtitle=`<span class="lab-tag">prototype</span> The goal: a language plugin type for MariaDB. A server branch adds the plugin type, dollar-quoted bodies and CREATE FUNCTION / PROCEDURE ... LANGUAGE, so that a stored routine can be written in any language a plugin provides.`
+    subtitle=`<span class="lab-tag">prototype</span> Scripting language plugin support for MariaDB, adding a new plugin type, dollar-quoted bodies and CREATE FUNCTION / PROCEDURE ... LANGUAGE.`
     link="https://github.com/OlafRocket/server/tree/lang-ext"
     style="background: radial-gradient(ellipse at 50% 90%, rgba(190, 100, 30, 0.30), rgba(255, 255, 255, 0));"
   >}}
   {{< hextra/feature-card
     title="lang_python"
     icon="code"
-    subtitle=`<span class="lab-tag">experimental</span> Python inside MariaDB: a server plugin that runs CPython 3.14 and numpy in the server process. Inline code, named functions, columnar aggregates.`
+    subtitle=`<span class="lab-tag">experimental</span> Python inside MariaDB: a server plugin that runs CPython 3.14 and numpy in the server process. Inline code, named functions, columnar aggregates and stored routines.`
     link="docs"
     style="background: radial-gradient(ellipse at 50% 90%, rgba(150, 82, 38, 0.30), rgba(255, 255, 255, 0));"
   >}}
   {{< hextra/feature-card
     title="lang_js"
     icon="lightning-bolt"
-    subtitle=`<span class="lab-tag">prototype</span> JavaScript stored routines for MariaDB on QuickJS-ng: functions and procedures in the language JAVASCRIPT.`
+    subtitle=`<span class="lab-tag">prototype</span> JavaScript inside MariaDB, built to test the new language plugin interface. Based on QuickJS-ng.`
     link="https://github.com/OlafRocket/lang_js"
     style="background: radial-gradient(ellipse at 50% 90%, rgba(96, 58, 34, 0.28), rgba(255, 255, 255, 0));"
   >}}
@@ -59,7 +59,7 @@ layout: hextra-home
   {{< hextra/feature-card
     title="y-cpp"
     icon="share"
-    subtitle=`<span class="lab-tag">library</span> A minimal port of the Yjs shared editing library to native C++.`
+    subtitle=`<span class="lab-tag">library</span> A port of the Yjs shared editing library to native C++. It started minimal and keeps growing.`
     link="https://github.com/OlafRocket/y-cpp"
     style="background: radial-gradient(ellipse at 50% 90%, rgba(200, 110, 40, 0.28), rgba(255, 255, 255, 0));"
   >}}
